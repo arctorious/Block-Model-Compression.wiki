@@ -27,3 +27,5 @@ An Octree is a useful data structure for representing a mapped region because it
 #### Interface
 
 #### Complexities
+
+### Future developments
