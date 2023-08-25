@@ -11,3 +11,5 @@ We counted the number of the same elements in one dimension only and outputted w
 ### Complexities
 
 ### Future developments
+
+2D and 3D runlength encoding may be considered in the next few sprints for a larger parent block. For the current sprint we only consider small parent blocks, thus, a higher dimension of runlength encoding is less efficient in this case. 
