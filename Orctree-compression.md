@@ -1,4 +1,6 @@
-### Orctree compression
+### Octree compression
+
+## What is an Octree?
 
 An octree is a hierarchical data structure used primarily in computer graphics, computer vision, and other fields to represent and efficiently process three-dimensional data. The term "octree" is derived from "oct" (meaning eight) and "tree," reflecting the structure's division of 3D space into octants (eight subdivisions) in a tree-like manner.
 
