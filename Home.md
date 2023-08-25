@@ -9,3 +9,7 @@
 - and their speed on the current sprint on the titan page?
 
 ### **Optimisation algorithms**
+
+- introduce each optimisation algorithm and how they help
+
+- speed improvements maybe?
