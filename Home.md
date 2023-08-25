@@ -7,3 +7,5 @@
 - with some description of the algorithms 
 
 - and their speed on the current sprint on the titan page?
+
+### **Optimisation algorithms**
