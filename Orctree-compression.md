@@ -1,6 +1,6 @@
 ### Octree compression
 
-## What is an Octree?
+#### What is an Octree?
 
 An octree is a hierarchical data structure used primarily in computer graphics, computer vision, and other fields to represent and efficiently process three-dimensional data. The term "octree" is derived from "oct" (meaning eight) and "tree," reflecting the structure's division of 3D space into octants (eight subdivisions) in a tree-like manner.
 
@@ -19,3 +19,7 @@ Level of Detail (LoD): Octrees can be used to manage different levels of detail 
 Ray Tracing: Octrees can be employed in ray tracing algorithms to accelerate the traversal of rays through a 3D scene, allowing for efficient ray-object intersection testing.
 
 Octrees are highly flexible and adaptable structures that can be tailored to suit different applications' needs. They provide a balance between spatial partitioning and efficient storage, making them valuable tools for managing and processing 3D data.
+
+#### Octree application for map compression
+
+An Octree is a useful data structure for representing a mapped region because it can reduce storage size for regions of the map that contain uniform data. A uniform region can be represented using a single node in a tree. This sparse representation is efficient in terms of storage.
