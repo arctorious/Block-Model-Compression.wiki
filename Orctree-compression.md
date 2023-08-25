@@ -23,3 +23,9 @@ Octrees are highly flexible and adaptable structures that can be tailored to sui
 #### Octree application for map compression
 
 An Octree is a useful data structure for representing a mapped region because it can reduce storage size for regions of the map that contain uniform data. A uniform region can be represented using a single node in a tree. This sparse representation is efficient in terms of storage.
+
+### Our Octree implementation
+
+#### Interface
+
+#### Complexities
