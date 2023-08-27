@@ -1,5 +1,3 @@
-# Coding Standards:
-
 All loops iterating through 3D space should be structured with z, y, x nested loops, like so:
 
 `for(int z = 0; z < Z_MAX; ++z) {`
