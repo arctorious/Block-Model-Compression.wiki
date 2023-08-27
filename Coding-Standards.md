@@ -1,9 +1,12 @@
 All loops iterating through 3D space should be structured with z, y, x nested loops, like so:
 
-`for(int z = 0; z < Z_MAX; ++z) {`
-    `for(int y = 0; y < Y_MAX; ++y) {`
-        `for(int x = 0; x < X_MAX; ++x) {`
-            `// Your code here`
+`for(int z = 0; z < Z_MAX; z++)`
+`{`
+    `for(int y = 0; y < Y_MAX; y++)`
+    `{`
+        `for(int x = 0; x < X_MAX; x++)`
+        `{`
+            `//Your Code here`
         `}`
     `}`
 `}`
