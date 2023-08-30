@@ -24,6 +24,8 @@ An Octree is a useful data structure for representing a mapped region because it
 
 ### Our Octree implementation
 
+The Octree splits each input block into four sub blocks with the same dimension. It compares whether the sub blocks are different to each other, if there is a difference, then it will recurse on the sub blocks and perform the same operation. Until the input block is the same, and then the compression will be outputted with the dimension of the input block. The addition to this function is, the sub block will compare adjacent blocks, via the aggregate function. The sub block will combine with the adjacent block with the same elements, stop the recursion and outputs the compressed result from the combined block. 
+
 #### Interface
 
 #### Complexities
