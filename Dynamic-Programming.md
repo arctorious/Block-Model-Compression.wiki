@@ -4,7 +4,7 @@ Dynamic Programming is a optimization method to simplify a complex problem into 
 
 ### Our Dynamic Programming implementation
 
-Our dynamic programming method utilizes tabulation to iterate through each cell of every sub-block and cal-culate the biggest possible sub-block based on the position of each cell. It then iterates through the dynamic programming array in reverse order
+Our dynamic Programming method utilizes tabulation to iterate through each cell of every sub-block and cal-culate the biggest possible sub-block based on the position of each cell. It then iterates through the dynamic programming array in reverse order
 and prints the best sub-blocks.
 
 ### Interface
