@@ -1,9 +1,12 @@
-#### Code Quality Checks: The code that is being merged to main branch has passed code review, meets coding standards, and adheres to agreed-upon guidelines for maintainability and readability. Code has been reviewed and approved by peers. Code has been following group coding standards.
+#### Code Quality Checks: 
+The code that is being merged to main branch has passed code review, meets coding standards, and adheres to agreed-upon guidelines for maintainability and readability. Code has been reviewed and approved by peers. Code has been following group coding standards.
 
 
-#### Integration and optimization: Changes made to the base classes for optimization purposes will still allow the rest of the codebase to function without errors. Any optimizations to be made that would break the code but provide promising results must be discussed with the rest of the development team before applying it to the main codebase.
+#### Integration and optimization: 
+Changes made to the base classes for optimization purposes will still allow the rest of the codebase to function without errors. Any optimizations to be made that would break the code but provide promising results must be discussed with the rest of the development team before applying it to the main codebase.
 
-####Compilation testing: The compiled version of the code works on the Titan Windows machine and has been tested with the given Python testing script locally.
+####Compilation testing: 
+The compiled version of the code works on the Titan Windows machine and has been tested with the given Python testing script locally.
 
 All loops iterating through 3D space should be structured with z, y, x nested loops, like so:
 ```
