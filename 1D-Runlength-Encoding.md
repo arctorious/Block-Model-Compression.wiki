@@ -1,10 +1,10 @@
 ### What is Runlength Encoding
 
-Runlength encoding is a compression method where sequence of the same elements are stored as a singe data value, representing the repeated element. 
+1D Run-Length Encoding (RLE) is a simple and efficient data compression method used to represent a sequence of data where consecutive identical elements are replaced with a single element followed by a count of how many times that element repeats in the sequence. It is most effective when applied to data with extended sequences of repeated values. In cases where the input data contains many unique values or frequent value changes, the compression achieved by RLE may be limited. The time complexity is O(n). 
 
 ### Our Runlength Encoding implementation
 
-We counted the number of the same elements in one dimension only and outputted whenever we encountered the end of a block, or a different element. 
+We counted the number of the same elements in one dimension only and outputted whenever we encountered the end of a block or a different element. 
 
 ### Interface
 
