@@ -22,7 +22,8 @@ for(int z = 0; z < Z_MAX; z++)
 }
 ```
 
-#### Function Calls: When making function calls that involve coordinates, the arguments should be in the order x, y, z, followed by any additional parameters:
+#### Function Calls: 
+When making function calls that involve coordinates, the arguments should be in the order x, y, z, followed by any additional parameters:
 
 `functionName(x, y, z, additionalParam1, additionalParam2, ...);`
 
