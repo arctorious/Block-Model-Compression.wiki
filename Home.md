@@ -6,7 +6,7 @@
 
 - with some description of the algorithms 
 
-- and their speed on the current sprint on the titan page?
+- and their speed on the current sprint on the titan page? [🏃‍♂️](https://emojipedia.org/man-running)
 
 ### **Optimisation algorithms**
 
