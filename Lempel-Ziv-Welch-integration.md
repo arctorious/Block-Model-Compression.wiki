@@ -19,7 +19,7 @@ LZW Explanation:
 ### Future developments
 The Lempel-Ziv-Welch approach has proved to be much more difficult than originally anticipated, although significant progress has still been made. The current approach for LZW does work for the Intro and Fast competition but we discovered that the concept of breaking down the problem into multiple binary compression problems can be applied to develop other algorithms which rival or better in compression such as 3D Decomposition.
 
-Final Speed and Compression on Intro Competition: 10 ms, 93.6981%
+
 
 
 
