@@ -8,6 +8,7 @@ Our 3D decomposition method iterates all the concave edges and separators (plane
 ## Complexities
 Worst case: time  O(XYZ + (X + Y + Z)^2), space O(2*XYZ), where XYZ is the parent block's dimension
 Best case: time O(XYZ), space O(1) where no separators / edges are found
+It trumps compression rate along all the algorithms developed by the team so far, but falls short of speed compared to other algorithms.
 
 ## Research
 3d Block generator to make test cases stored as vectors, where 1 repersent a block and 0 repersent others:
