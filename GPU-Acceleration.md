@@ -6,6 +6,9 @@ We experimented it with the 1d RLE algorithm by first allocating memory for shar
 During the process, the compressBlock function is made global to be executed on the GPU and callable from the host. Since the function will be run in parallel by multiple threads, the starting indices are also mapped to different threads with a unique thread ID each for tracking. However, the kernel is launched with a fixed number of threads and threads per block to map with the size and dimension of dataset to be compressed. (4,4,4 for intro).
 
 ## Interface
+GPU Acceleration with CUDA Guide:
+[https://developer.nvidia.com/how-to-cuda-c-cpp](https://developer.nvidia.com/how-to-cuda-c-cpp)
+
 ## Complexities
 ## Future developments
 We explored using the CUDA framework for GPU acceleration, ultimately we decided against it due to the complexity involved in implementing compressors in CUDA in limited timeframe. However, we did manage to test it out with a few simpler algorithms like 1D RLE.
