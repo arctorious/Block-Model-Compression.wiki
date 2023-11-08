@@ -29,6 +29,7 @@ The Octree splits each input block into four sub blocks with the same dimension.
 #### Interface
 
 #### Complexities
+Time complexity : O(nlogn)
 
 ### Future developments
 Attempts to make octree work for hidden competitions is in progress.
