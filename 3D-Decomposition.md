@@ -1,12 +1,21 @@
 ## What is 3D Decomposition
-The 3D Decomposition algorithm looks at all the concave corners in a 3D structure and uses a greedy method to figure out the best way to separate the irregular sub-blocks into rectangular blocks for compression. The algorithm iterates through each row and maps indices in the parent block to 'sub blocks'. When a contiguous row of blocks of the same type is encountered, it is merged to any contiguous block from the previous row. If this cannot be done, the block from the previous row is merged with a block from the previous slice.
+The 3D Decomposition algorithm looks at all the concave corners in a 3D structure and uses a greedy method to figure out the best way to separate the irregular sub-blocks into rectangular blocks for compression. 
 
-viterbi 
-## Our Dynamic Programming implementation
-Our dynamic Programming method utilizes tabulation to iterate through each cell of every sub-block and cal-culate the biggest possible sub-block based on the position of each cell. It then iterates through the dynamic programming array in reverse order and prints the best sub-blocks. It has a significantly high compression rate for the test cases. It has a significantly high compression rate for the test cases.  Run-time is significantly slower than the runlength-encoding and the octree algorithm.
+
+## Our 3D Decomposition implementation
+Our 3D decomposition method iterates all the concave edges and separators (plane or line) that can divide the 3d object into smaller parts, and calculate weights for the separators, removes unused separators, and finds the separators with the maximum weight. The separators are then used to create a graph, find an independent set and set the final walls. The separators and edges are then updated by removing those erased by the walls and splitting the remaining ones by the walls. After the loop, the method creates a map of walls, forms blocks using this map, and merges adjacent blocks. 
 
 ## Complexities
-This process allows for somewhat effective compression in an O(n) time complexity where n is the number of blocks present in the parent block. 
+Worst case: time  O(XYZ + (X + Y + Z)^2), space O(2*XYZ), where XYZ is the parent block's dimension
+Best case: time O(XYZ), space O(1) where no separators / edges are found
+
+## Research
+3d Block generator to make test cases stored as vectors, where 1 repersent a block and 0 repersent others:
+[http://hoschl.cz/cyril/voxels/](http://hoschl.cz/cyril/voxels/)
+
+Research Paper on 3d Binary Decomposition:
+[dml.cz/bitstream/handle/10338.dmlcz/147950/Kybernetika_55-2019-5_1.pdf]
 
 ## Future developments
-Dynamic programming has been mostly finalised in the previous sprint but bugs are still being addressed in the current sprint to work for non-square cubes.
+3D Decomposition has been mostly finalised in the current sprint, working for Intro, Fast and Comb but may be optimised to face varying future test cases and expand on space and time complexity. 
+
