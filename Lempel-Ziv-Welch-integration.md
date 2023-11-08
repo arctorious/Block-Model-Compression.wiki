@@ -9,8 +9,8 @@ We decided to go with the approach of breaking the problem down into multiple bi
 decided that since the upcoming input data sizes are going to be more diverse in content and it would be more efficient to compress down to detail than remembering repeated patterns to save compression time.
 
 ### Complexities
-It is greedy although it takes linear time to build and print out the ideal sub block in a top down manner. 
-Time complexity: O(n)
+Time complexity: O(1). The time it takes to compress or decompress grows linearly with the size of the input data. 
+It is thus far the fastest algorithm we have implemented, before we optimised the other algorithms in terms of I/O and error logging.
 
 ## Research:
 LZW Explanation:
