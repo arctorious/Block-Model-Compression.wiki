@@ -14,7 +14,7 @@ Our dynamic Programming method utilizes tabulation to iterate through each cell 
 ### Complexities
 It is greedy although it takes linear time to build and print out the ideal subblock in a top down manner (memoisation). 
 Time complexity: Polynomial - O(n^3) 
-It trumps compression rate along all the algorithms developed by the team so far, but falls short of speed compared to other algorithms.
+
 
 ### Future developments
 
