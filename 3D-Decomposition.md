@@ -1,12 +1,12 @@
-## What is Dynamic Programming
-Dynamic Programming is a optimization method to simplify a complex problem into simpler sub-problems in a recursive manner, and store the results of the subproblems to reduce the need for additional computation.
+## What is 3D Decomposition
+The 3D Decomposition algorithm looks at all the concave corners in a 3D structure and uses a greedy method to figure out the best way to separate the irregular sub-blocks into rectangular blocks for compression. The algorithm iterates through each row and maps indices in the parent block to 'sub blocks'. When a contiguous row of blocks of the same type is encountered, it is merged to any contiguous block from the previous row. If this cannot be done, the block from the previous row is merged with a block from the previous slice.
 
+viterbi 
 ## Our Dynamic Programming implementation
-Our dynamic Programming method utilizes tabulation to iterate through each cell of every sub-block and cal-culate the biggest possible sub-block based on the position of each cell. It then iterates through the dynamic programming array in reverse order and prints the best sub-blocks.
+Our dynamic Programming method utilizes tabulation to iterate through each cell of every sub-block and cal-culate the biggest possible sub-block based on the position of each cell. It then iterates through the dynamic programming array in reverse order and prints the best sub-blocks. It has a significantly high compression rate for the test cases. It has a significantly high compression rate for the test cases.  Run-time is significantly slower than the runlength-encoding and the octree algorithm.
 
-## Interface
 ## Complexities
-It is greedy although it takes linear time to build and print out the ideal sub block in a top down manner.
+This process allows for somewhat effective compression in an O(n) time complexity where n is the number of blocks present in the parent block. 
 
 ## Future developments
 Dynamic programming has been mostly finalised in the previous sprint but bugs are still being addressed in the current sprint to work for non-square cubes.
