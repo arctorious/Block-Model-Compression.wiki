@@ -15,7 +15,7 @@ It trumps compression rate along all the algorithms developed by the team so far
 [http://hoschl.cz/cyril/voxels/](http://hoschl.cz/cyril/voxels/)
 
 Research Paper on 3d Binary Decomposition:
-[dml.cz/bitstream/handle/10338.dmlcz/147950/Kybernetika_55-2019-5_1.pdf]
+[http://dml.cz/bitstream/handle/10338.dmlcz/147950/Kybernetika_55-2019-5_1.pdf]
 
 ## Future developments
 3D Decomposition has been mostly finalised in the current sprint, working for Intro, Fast and Comb but may be optimised to face varying future test cases and expand on space and time complexity. 
