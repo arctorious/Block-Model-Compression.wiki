@@ -1,6 +1,6 @@
 ### Welcome to the BLOCK11 wiki!
 
-### ** Compression algorithms **
+### **Compression algorithms**
 
 - Links to research material 🔗
 
