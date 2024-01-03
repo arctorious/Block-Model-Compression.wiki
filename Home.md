@@ -2,14 +2,14 @@
 
 ### ** Compression algorithms **
 
-- Links to research material [🔗](https://emojipedia.org/link) 
+- Links to research material 🔗
 
-- Description of the algorithms in our implementation [📄](https://emojipedia.org/page-facing-up)
+- Description of the algorithms in our implementation 📄
 
-- and their speed on the current sprint on the titan page [🏃‍♂️](https://emojipedia.org/man-running)
+- The speed of each respective algorithm 🏃‍♂️
 
 ### **Optimisation algorithms**
 
 - introduce each optimisation algorithm and how they help ⚙️
 
-- Speed improvements on titan page ⚡
+- Speed improvements ⚡
